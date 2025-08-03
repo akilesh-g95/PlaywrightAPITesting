@@ -87,5 +87,6 @@ test('Patch Api Request using dynamic  Json', async ({ request }) => {
     )
      expect((await deleteresponse).status()).toEqual(201);
      expect((await deleteresponse).statusText()).toBe('Created')
+     console.log("updating API test")
 
 })
